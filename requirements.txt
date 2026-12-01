@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+langchain-experimental
+chainlit
+pydantic
+python-dotenv
+tiktoken
+pypdf
